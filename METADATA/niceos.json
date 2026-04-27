@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-setuptools:python3-setuptools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-wheel"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(setuptools)"
+    ],
+    "Requires": [
+      "python3",
+      "python3-setuptools = 80.9.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/setuptools@80.9.0",
+    "purl_rpm": "pkg:rpm/python3-setuptools@80.9.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "setuptools",
+      "version": "80.9.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5ee4c137266b940f3f1590dae1aa40b2f9cda4a5f9893a23c7d6c5c1659253ae",
+  "metadata_format": 2,
+  "package_dir": "python3-setuptools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-setuptools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "setuptools-80.9.0.tar.gz",
+        "gost12": "942265c13549bc0e5f226575eee72991e52a41877a21864dd835d489da33ea5a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "setuptools-80.9.0.tar.gz",
+        "remote_url": "https://pypi.org/packages/source/s/setuptools/setuptools-80.9.0.tar.gz",
+        "sha256": "f36b47402ecde768dbfafc46e8e4207b4360c654f1f3bb84475f0a28628fb19c",
+        "size": 1319958,
+        "token": "https://pypi.org/packages/source/s/setuptools/setuptools-80.9.0.tar.gz",
+        "wanted": "setuptools-80.9.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "80.9.0-1",
+    "gost12": "12cb953094022dbe3e4bc7b6ff536e220f9f4036ba3700d02b335ddd17c3e109",
+    "license": "MIT",
+    "name_tag": "python3-setuptools",
+    "preprocessed_sha256": "02dde7bb6be0a6e55dcec6bf6f53b82df26be788231b8ac7bc183d2bf2eb2376",
+    "release": "1",
+    "sha256": "de346f785ef550b3dbff52d99c5563b0d26f35cf818b1511d39fb225e007d327",
+    "summary": "Utilities to build, distribute, and install Python packages",
+    "url": "https://pypi.org/project/setuptools",
+    "version": "80.9.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "pypi.org"
+    ]
+  }
+}

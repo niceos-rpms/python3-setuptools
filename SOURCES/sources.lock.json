@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "setuptools-80.9.0.tar.gz",
+      "gost12": "942265c13549bc0e5f226575eee72991e52a41877a21864dd835d489da33ea5a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "setuptools-80.9.0.tar.gz",
+      "remote_url": "https://pypi.org/packages/source/s/setuptools/setuptools-80.9.0.tar.gz",
+      "sha256": "f36b47402ecde768dbfafc46e8e4207b4360c654f1f3bb84475f0a28628fb19c",
+      "size": 1319958,
+      "token": "https://pypi.org/packages/source/s/setuptools/setuptools-80.9.0.tar.gz",
+      "wanted": "setuptools-80.9.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-setuptools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "80.9.0-1",
+    "name": "python3-setuptools",
+    "release": "1",
+    "version": "80.9.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-setuptools.spec",
+    "gost12": "12cb953094022dbe3e4bc7b6ff536e220f9f4036ba3700d02b335ddd17c3e109",
+    "preprocessed_sha256": "02dde7bb6be0a6e55dcec6bf6f53b82df26be788231b8ac7bc183d2bf2eb2376",
+    "sha256": "de346f785ef550b3dbff52d99c5563b0d26f35cf818b1511d39fb225e007d327"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/setuptools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-setuptools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-setuptools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "80.9.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "de346f785ef550b3dbff52d99c5563b0d26f35cf818b1511d39fb225e007d327"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5ee4c137266b940f3f1590dae1aa40b2f9cda4a5f9893a23c7d6c5c1659253ae"
+        }
+      ],
+      "purl": "pkg:rpm/python3-setuptools@80.9.0-1",
+      "type": "library",
+      "version": "80.9.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f36b47402ecde768dbfafc46e8e4207b4360c654f1f3bb84475f0a28628fb19c"
+        }
+      ],
+      "name": "setuptools-80.9.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://pypi.org/packages/source/s/setuptools/setuptools-80.9.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "setuptools-80.9.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "setuptools",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-setuptools"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-setuptools"
+        }
+      ],
+      "purl": "pkg:pypi/setuptools@80.9.0",
+      "type": "library",
+      "version": "80.9.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/setuptools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-setuptools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-setuptools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "80.9.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "de346f785ef550b3dbff52d99c5563b0d26f35cf818b1511d39fb225e007d327"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5ee4c137266b940f3f1590dae1aa40b2f9cda4a5f9893a23c7d6c5c1659253ae"
+        }
+      ],
+      "purl": "pkg:rpm/python3-setuptools@80.9.0-1",
+      "type": "library",
+      "version": "80.9.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
